@@ -1,6 +1,6 @@
 cask "hypermac" do
-  version "0.8.0,preview-0.8.0-8538581"
-  sha256 "d31758d467615fe34f4879bc6459600cac2b313fef8953cfb8387072f74974a6"
+  version "0.8.0,preview-0.8.0-ad59faa"
+  sha256 "4fe3036007367c7ede2096e35ddc1b7dc5eabf2884a856d110ec0a37263571b6"
 
   url "https://github.com/c0dewars/HyperMac/releases/download/#{version.csv.second}/HyperMac-#{version.csv.first}-apple-silicon-preview.dmg"
   name "HyperMac"
